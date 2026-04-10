@@ -1,0 +1,75 @@
+/* --- Arrière-plan de l'application --- */
+.stApp {
+    /* Crée un dégradé de 4 couleurs incliné à -45 degrés */
+    background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+    /* Agrandit la taille du dégradé pour permettre le mouvement */
+    background-size: 400% 400%;
+    /* Applique l'animation nommée 'gradient' sur 15 secondes en boucle */
+    animation: gradient 15s ease infinite;
+}
+
+/* --- Définition de l'animation du dégradé --- */
+@keyframes gradient {
+    0% { background-position: 0% 50%; }   /* Position de départ */
+    50% { background-position: 100% 50%; } /* Position intermédiaire (déplacement) */
+    100% { background-position: 0% 50%; }  /* Retour au départ pour la boucle */
+}
+
+/* --- Style de la carte centrale (Effet de Verre) --- */
+[data-testid="stVerticalBlock"] > div:has(.stImage) {
+    background: rgba(255, 255, 255, 0.15); /* Couleur blanche très transparente */
+    backdrop-filter: blur(15px);           /* Floute ce qui se trouve derrière la carte */
+    border-radius: 30px;                   /* Arrondit les angles */
+    border: 1px solid rgba(255, 255, 255, 0.3); /* Ajoute une bordure fine et discrète */
+    padding: 30px;                         /* Espace intérieur entre le bord et l'image */
+    box-shadow: 0 25px 45px rgba(0,0,0,0.2);    /* Ajoute une ombre portée profonde */
+}
+
+/* --- Style des Titres (H1) --- */
+h1 {
+    font-family: 'Inter', sans-serif;      /* Utilise une police moderne */
+    color: white !important;               /* Force la couleur en blanc */
+    text-align: center;                    /* Centre le texte */
+    font-size: 3rem !important;            /* Définit une grande taille de texte */
+    font-weight: 800 !important;           /* Met le texte en très gras */
+    text-shadow: 0 5px 15px rgba(0,0,0,0.3); /* Ajoute une ombre sous les lettres */
+}
+
+/* --- Style des Boutons de l'interface --- */
+.stButton>button {
+    background: #008080 !important;               /* Deep Teal officiel */
+    color: white !important;                       /* Texte blanc pour le contraste */
+    border: none !important;                       /* Pas de bordure pour un look moderne */
+    border-radius: 12px !important;                /* Angles arrondis */
+    font-weight: bold !important;                  /* Texte gras */
+    transition: 0.3s all !important;               /* Animation fluide */
+    width: 100%;                                   /* Pleine largeur */
+    box-shadow: 0 4px 15px rgba(0, 128, 128, 0.3); /* Ombre portée Teal */
+}
+
+/* --- Effet au survol des boutons --- */
+.stButton>button:hover {
+    background: #006666 !important;                /* Teal plus sombre au survol */
+    color: white !important;
+    transform: translateY(-2px);                   /* Effet de sustentation */
+    box-shadow: 0 6px 20px rgba(0, 128, 128, 0.4);
+}
+
+/* --- Style des liens de partage (Twitter, WhatsApp...) --- */
+.share-link {
+    display: inline-block;                 /* Permet de donner une taille au lien */
+    padding: 10px;                         /* Espace intérieur */
+    margin: 5px;                           /* Espace entre les boutons */
+    border-radius: 8px;                    /* Coins arrondis */
+    text-decoration: none !important;      /* Enlève le soulignement des liens */
+    color: white !important;               /* Texte blanc */
+    font-weight: bold;                     /* Texte gras */
+    text-align: center;                    /* Centre le texte */
+    width: 100%;                           /* Largeur complète dans sa colonne */
+    border: 1px solid rgba(255,255,255,0.2); /* Bordure discrète */
+    transition: 0.3s;                      /* Animation rapide */
+}
+.twitter { background: #1DA1F2; }          /* Couleur officielle Twitter */
+.whatsapp { background: #25D366; }         /* Couleur officielle WhatsApp */
+.facebook { background: #4267B2; }         /* Couleur officielle Facebook */
+.linkedin { background: #0077b5; }         /* Couleur officielle LinkedIn */

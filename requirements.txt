@@ -1,0 +1,6 @@
+streamlit
+Pillow
+cloudinary
+sqlalchemy
+psycopg2-binary
+python-dotenvrequests
